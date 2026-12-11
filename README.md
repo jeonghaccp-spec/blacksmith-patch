@@ -1,1 +1,1 @@
-# blacksmith-patch
+나의 대장간 테스트 앱이 받는 패치 파일입니다. manifest.json의 번호가 앱에 있는 번호보다 크면 game 안의 html로 바꿉니다. 서명 키는 이 저장소에 없습니다.
